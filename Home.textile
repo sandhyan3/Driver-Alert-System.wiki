@@ -38,11 +38,3 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 
 Sprint Backlog (8/22 to 9/2)
 
-DAS_01.The system shall be able to Register any user 
-
-DAS_01.1.The system shall be able to provide a Registration  page with the following fields Name, DOB, gender, age, height, weight, email, password, contact number and a button for register
-
-DAS_01.2.The system shall be able to store the user information(Name, DOB, gender, age, height, weight, email, password, contact number) in Datasource(TBD)
-
-DAS_02.The system shall be able to provide a login page 
-
